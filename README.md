@@ -182,6 +182,8 @@ jupyter notebook motor_credit_scoring_explicado.ipynb
 
 ## Autor
 
+Gabriel Alejandro Herrera Gandarela
+
 Desarrollado como proyecto final del **Diplomado en Ciencia de Datos**  
 ENES UNAM León, Guanajuato
 
