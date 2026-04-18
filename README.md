@@ -1,5 +1,5 @@
 # Motor de Credit Scoring y Valoración de Pérdida Esperada
-### Diplomado en Ciencia de Datos — ENES UNAM León, Guanajuato
+### "De 0 a Data Scientist: Python, Machine Learning y Negocio"
 
 ---
 
@@ -184,13 +184,8 @@ jupyter notebook motor_credit_scoring_explicado.ipynb
 
 Gabriel Alejandro Herrera Gandarela
 
-Desarrollado como proyecto final del **Diplomado en Ciencia de Datos**  
-ENES UNAM León, Guanajuato
+Desarrollado como proyecto final del **"De 0 a Data Scientist: Python, Machine Learning y Negocio"**  
 
-> Este proyecto fue desarrollado originalmente como entregable de un curso de
-> Ciencia de Datos y extendido para el Diplomado con análisis de rentabilidad,
-> calibración de probabilidades, detección de data leakage y proyección de
-> payback period.
 
 ---
 
